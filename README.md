@@ -1,5 +1,11 @@
 # ChatMem
 
+**给 Codex、Claude、Gemini 等编程助手共享本地项目记忆。** 切换对话或交接任务时，可以检索历史记录，找回已经确认的决定、最近的修改和仍需验证的工作。
+
+[下载桌面端](https://github.com/Rimagination/ChatMem/releases) · [配置 MCP](./docs/CHATMEM_MCP_SETUP.md)
+
+> 读取这个仓库最近的交接记录。列出已经完成的改动、还没跑的检查和对应的原始对话。先不要改文件。
+
 ChatMem is a local-first memory layer for AI coding agents.
 
 It keeps project history, useful rules, handoff notes, and searchable conversation sources on your own machine, so Claude, Codex, Gemini, OpenCode, ZCode, Hermes, and other supported agents can continue work without asking you to retell the same context.
