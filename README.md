@@ -108,3 +108,22 @@ cargo build --release --bin chatmem-mcp --manifest-path .\src-tauri\Cargo.toml
 Pushing a tag such as `v1.2.5` triggers GitHub Actions. The workflow produces Windows NSIS and MSI installers, a portable zip, Apple Silicon and Intel DMGs, a macOS updater package and Tauri updater metadata. Required repository secrets are `TAURI_PRIVATE_KEY` and `TAURI_KEY_PASSWORD`.
 
 [Updater endpoint](https://github.com/Rimagination/ChatMem/releases/latest/download/latest.json) · [Development](./DEVELOPMENT.md) · [Release checklist](./docs/CHATMEM_RELEASE_CHECKLIST.md) · [MIT license](LICENSE)
+
+## About the author
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp"><img src="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp" width="800" alt="Contact card for 川柏同学 with GitHub handle Rimagination and a WeChat QR code. Open the full-size image."></a>
+</p>
+
+## Star History
+
+<p align="center">
+  <a href="https://www.star-history.com/?repos=Rimagination%2FChatMem&amp;type=date&amp;legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Rimagination%2FChatMem&amp;type=date&amp;legend=top-left&amp;theme=dark">
+      <img src="https://api.star-history.com/svg?repos=Rimagination%2FChatMem&amp;type=date&amp;legend=top-left&amp;theme=light" width="720" alt="GitHub star history for Rimagination/ChatMem">
+    </picture>
+  </a>
+</p>
+
+[Open the interactive Star History chart](https://www.star-history.com/?repos=Rimagination%2FChatMem&type=date&legend=top-left)

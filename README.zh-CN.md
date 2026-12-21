@@ -92,3 +92,22 @@ cargo build --release --bin chatmem-mcp --manifest-path .\src-tauri\Cargo.toml
 推送形如 `v1.2.5` 的标签会触发 GitHub Actions，生成 Windows 的 NSIS、MSI 和便携压缩包，macOS 的 Apple Silicon 与 Intel DMG、更新包，以及 Tauri 更新元数据。仓库 Secrets 需要 `TAURI_PRIVATE_KEY` 和 `TAURI_KEY_PASSWORD`。
 
 [更新端点](https://github.com/Rimagination/ChatMem/releases/latest/download/latest.json) · [开发说明](./DEVELOPMENT.md) · [发布清单](./docs/CHATMEM_RELEASE_CHECKLIST.md) · [MIT 许可](LICENSE)
+
+## 作者名片
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp"><img src="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp" width="800" alt="川柏同学的名片，含 GitHub 账号 Rimagination 和微信二维码。点击查看原图。"></a>
+</p>
+
+## Star History
+
+<p align="center">
+  <a href="https://www.star-history.com/?repos=Rimagination%2FChatMem&amp;type=date&amp;legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Rimagination%2FChatMem&amp;type=date&amp;legend=top-left&amp;theme=dark">
+      <img src="https://api.star-history.com/svg?repos=Rimagination%2FChatMem&amp;type=date&amp;legend=top-left&amp;theme=light" width="720" alt="GitHub Star 变化曲线 · Rimagination/ChatMem">
+    </picture>
+  </a>
+</p>
+
+[查看交互版 Star History](https://www.star-history.com/?repos=Rimagination%2FChatMem&type=date&legend=top-left)
