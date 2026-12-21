@@ -2,6 +2,8 @@
   <img src="src-tauri/icons/128x128.png" alt="ChatMem" width="106">
 </p>
 
+<div align="center">
+
 # ChatMem
 
 [简体中文](./README.zh-CN.md) · **English**
@@ -9,6 +11,8 @@
 **Share local project memory across AI coding agents.** When you move between Claude, Codex, Gemini and other supported agents, recover decisions, recent changes and unfinished checks with links back to the original conversation history.
 
 [Download ChatMem](https://github.com/Rimagination/ChatMem/releases) · [MCP setup](./docs/CHATMEM_MCP_SETUP.md) · [Release notes v1.2.6](./docs/releases/v1.2.6.md)
+
+</div>
 
 <a id="download"></a>
 

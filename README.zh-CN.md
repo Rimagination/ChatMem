@@ -2,6 +2,8 @@
   <img src="src-tauri/icons/128x128.png" alt="ChatMem" width="106">
 </p>
 
+<div align="center">
+
 # ChatMem
 
 **简体中文** · [English](./README.md)
@@ -9,6 +11,8 @@
 **让 Codex、Claude、Gemini 等编程助手在本机共享项目记忆。** 切换窗口或交接任务时，找回已确认的决定、最近的改动和仍需验证的工作，并能回到对应的历史对话。
 
 [下载桌面端](https://github.com/Rimagination/ChatMem/releases) · [配置 MCP](./docs/CHATMEM_MCP_SETUP.md) · [版本说明 v1.2.6](./docs/releases/v1.2.6.md)
+
+</div>
 
 ## 快速开始
 
