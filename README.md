@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="src-tauri/icons/128x128.png" alt="ChatMem" width="106">
+</p>
+
 # ChatMem
 
 [简体中文](./README.zh-CN.md) · **English**
